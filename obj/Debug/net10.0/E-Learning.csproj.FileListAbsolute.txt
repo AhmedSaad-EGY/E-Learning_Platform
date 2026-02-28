@@ -1,0 +1,14 @@
+F:\C#\E-Learning\bin\Debug\net10.0\E-Learning.exe
+F:\C#\E-Learning\bin\Debug\net10.0\E-Learning.deps.json
+F:\C#\E-Learning\bin\Debug\net10.0\E-Learning.runtimeconfig.json
+F:\C#\E-Learning\bin\Debug\net10.0\E-Learning.dll
+F:\C#\E-Learning\bin\Debug\net10.0\E-Learning.pdb
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.AssemblyInfoInputs.cache
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.AssemblyInfo.cs
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.csproj.CoreCompileInputs.cache
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.dll
+F:\C#\E-Learning\obj\Debug\net10.0\refint\E-Learning.dll
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.pdb
+F:\C#\E-Learning\obj\Debug\net10.0\E-Learning.genruntimeconfig.cache
+F:\C#\E-Learning\obj\Debug\net10.0\ref\E-Learning.dll
